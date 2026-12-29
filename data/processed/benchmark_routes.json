@@ -1,0 +1,77 @@
+{
+  "selection_seed": 20260101,
+  "center": {
+    "lat": 8.8882405,
+    "lng": 38.8092022,
+    "node": 5532653988
+  },
+  "route_count": 6,
+  "routes": [
+    {
+      "route_id": "R1",
+      "characteristic": "short-distance route",
+      "source": 5532653988,
+      "destination": 5541671053,
+      "source_lat": 8.8887751,
+      "source_lng": 38.8096564,
+      "destination_lat": 8.8935378,
+      "destination_lng": 38.8093945,
+      "verified_route_distance_meters": 698.6260201246429
+    },
+    {
+      "route_id": "R2",
+      "characteristic": "medium-distance route",
+      "source": 5532653988,
+      "destination": 14273143767,
+      "source_lat": 8.8887751,
+      "source_lng": 38.8096564,
+      "destination_lat": 8.8888663,
+      "destination_lng": 38.8192426,
+      "verified_route_distance_meters": 4135.865316742689
+    },
+    {
+      "route_id": "R3",
+      "characteristic": "long-distance route",
+      "source": 5532653988,
+      "destination": 5608377014,
+      "source_lat": 8.8887751,
+      "source_lng": 38.8096564,
+      "destination_lat": 8.868017,
+      "destination_lng": 38.801541,
+      "verified_route_distance_meters": 3940.1720085601237
+    },
+    {
+      "route_id": "R4",
+      "characteristic": "route with several alternative road connections",
+      "source": 5532653988,
+      "destination": 5565853973,
+      "source_lat": 8.8887751,
+      "source_lng": 38.8096564,
+      "destination_lat": 8.8950569,
+      "destination_lng": 38.7972009,
+      "verified_route_distance_meters": 2589.3963525288245
+    },
+    {
+      "route_id": "R5",
+      "characteristic": "route across a different area of the dataset",
+      "source": 5532653988,
+      "destination": 14273180265,
+      "source_lat": 8.8887751,
+      "source_lng": 38.8096564,
+      "destination_lat": 8.8756611,
+      "destination_lng": 38.8222463,
+      "verified_route_distance_meters": 2674.6422885171733
+    },
+    {
+      "route_id": "R6",
+      "characteristic": "challenging route with a larger search area (reversed direction)",
+      "source": 5529648808,
+      "destination": 5532653988,
+      "source_lat": 8.9059425,
+      "source_lng": 38.8281515,
+      "destination_lat": 8.8887751,
+      "destination_lng": 38.8096564,
+      "verified_route_distance_meters": 4214.42176985431
+    }
+  ]
+}

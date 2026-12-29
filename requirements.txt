@@ -1,0 +1,6 @@
+Flask>=3.0
+python-dotenv>=1.0
+osmnx>=1.9
+networkx>=3.3
+pytest>=8.0
+matplotlib>=3.8

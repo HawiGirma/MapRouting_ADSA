@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables
+.env
+
+# OS noise
+Thumbs.db
+.DS_Store
+
+# Heavy raw OSM caches; processed GraphML outputs are kept versioned
+data/raw/*.pbf
+data/raw/cache/

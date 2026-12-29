@@ -1,0 +1,8 @@
+alive 2026-12-29T22:43:48.8387747+03:00
+
+  Id StartTime              Path                                                                            
+  -- ---------              ----                                                                            
+6996 12/29/2026 10:20:19 PM C:\Users\Hawi.DESKTOP-RG57LPU\AppData\Local\Programs\Python\Python312\python.exe
+
+
+

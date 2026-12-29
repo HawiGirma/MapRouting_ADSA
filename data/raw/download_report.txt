@@ -1,0 +1,11 @@
+location: Addis Ababa Science and Technology University, Addis Ababa, Ethiopia
+center_provenance: geocoded
+center_lat: 8.8882405
+center_lng: 38.8092022
+search_radius_meters: 4000
+graph_type: MultiDiGraph
+directed: True
+multigraph: True
+nodes: 5255
+edges: 14547
+output_file: C:\Users\Hawi.DESKTOP-RG57LPU\Desktop\MapRouting\data\raw\addis_ababa_roads.graphml

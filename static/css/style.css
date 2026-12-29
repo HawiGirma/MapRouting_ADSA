@@ -1,0 +1,85 @@
+/* Layout and styling for the Map Routing System interface. */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1f2933;
+    background: #f5f7fa;
+}
+
+.app-header {
+    padding: 14px 20px;
+    background: #0f2a43;
+    color: #ffffff;
+}
+
+.app-header h1 {
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+.app-header p {
+    margin: 4px 0 0;
+    font-size: 0.9rem;
+    color: #c7d5e3;
+}
+
+.app-layout {
+    display: flex;
+    height: calc(100% - 84px);
+}
+
+.controls {
+    width: 300px;
+    padding: 16px;
+    overflow-y: auto;
+    background: #ffffff;
+    border-right: 1px solid #d9e2ec;
+}
+
+.panel {
+    margin-bottom: 16px;
+    padding: 12px;
+    border: 1px solid #d9e2ec;
+    border-radius: 8px;
+    background: #f9fbfd;
+}
+
+.panel h2 {
+    margin: 0 0 8px;
+    font-size: 1rem;
+}
+
+.hint {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #52606d;
+}
+
+.map-container {
+    flex: 1;
+    height: 100%;
+}
+
+/* Responsive stacking on narrow screens. */
+@media (max-width: 760px) {
+    .app-layout {
+        flex-direction: column;
+    }
+
+    .controls {
+        width: 100%;
+        max-height: 40%;
+    }
+
+    .map-container {
+        height: 60%;
+    }
+}

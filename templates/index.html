@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map Routing System &mdash; Addis Ababa</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="app-header">
+        <h1>Intelligent Map Routing System</h1>
+        <p>Dijkstra's and A* shortest routes on the Addis Ababa road network</p>
+    </header>
+
+    <main class="app-layout">
+        <aside class="controls">
+            <section class="panel">
+                <h2>Route controls</h2>
+                <p class="hint">Algorithm selection and results appear here in later phases.</p>
+            </section>
+        </aside>
+        <section id="map" class="map-container" aria-label="Interactive map of Addis Ababa"></section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="{{ url_for('static', filename='js/map.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/routing.js') }}"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            initMap({{ map_lat }}, {{ map_lng }});
+        });
+    </script>
+</body>
+</html>

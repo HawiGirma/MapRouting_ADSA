@@ -1,0 +1,30 @@
+{
+  "route_pairs_considered": 6,
+  "route_pairs_with_valid_measurements": 6,
+  "invalid_route_pairs": 0,
+  "successful_dijkstra_runs": 60,
+  "successful_astar_runs": 60,
+  "equivalent_route_distances": true,
+  "dijkstra": {
+    "mean_per_route_median_ms": 14.312683333400855,
+    "median_of_route_medians_ms": 12.38599999987855,
+    "mean_expanded_nodes": 1121.0,
+    "mean_visited_nodes": 1187.6666666666667,
+    "mean_examined_edges": 3236.5
+  },
+  "astar": {
+    "mean_per_route_median_ms": 14.353574999934912,
+    "median_of_route_medians_ms": 13.367074999678152,
+    "mean_expanded_nodes": 285.5,
+    "mean_visited_nodes": 333.1666666666667,
+    "mean_examined_edges": 838.3333333333334
+  },
+  "median_based_time_improvement_percent": -0.28570230739773034,
+  "mean_expanded_node_reduction_percent": 74.53166815343444,
+  "mean_examined_edge_reduction_percent": 74.09753334363252,
+  "median_based_speedup_ratio": 0.997151116252624,
+  "python_traced_peak_memory_bytes": {
+    "Dijkstra": 304271.3333333333,
+    "A*": 372552.6666666667
+  }
+}

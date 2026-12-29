@@ -1,0 +1,50 @@
+PHASE 5 — PERFORMANCE EXPERIMENT SUMMARY
+=========================================
+
+DATASET:
+Original nodes: 5255
+Processed nodes: 5255
+Processed directed edges: 14517
+
+EXPERIMENT CONFIGURATION:
+Route pairs: 6
+Warm-up runs per algorithm per route: 2
+Measured repetitions: 10
+
+CORRECTNESS:
+Successful Dijkstra runs: 60
+Successful A* runs: 60
+Equivalent route distances: True
+Invalid routes: 0
+
+OVERALL RESULTS:
+
+Dijkstra:
+Mean per-route median time: 14.312683333400855 ms
+Mean expanded nodes: 1121.0
+Mean examined edges: 3236.5
+
+A*:
+Mean per-route median time: 14.353574999934912 ms
+Mean expanded nodes: 285.5
+Mean examined edges: 838.3333333333334
+
+PERFORMANCE COMPARISON:
+Median-based time improvement: -0.28570230739773034 %
+Expanded-node reduction: 74.53166815343444 %
+Examined-edge reduction: 74.09753334363252 %
+Speedup ratio: 0.997151116252624
+
+GENERATED OUTPUTS:
+Raw CSV: written
+Summary CSV: written
+Overall JSON: written
+Metadata JSON: written
+Charts: 0
+Performance report: pending generation
+
+UNIT TESTS:
+Passed: 91
+Failed: 0
+
+PHASE 5: PASS

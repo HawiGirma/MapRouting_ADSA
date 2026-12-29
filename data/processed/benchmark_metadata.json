@@ -1,0 +1,24 @@
+{
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "operating_system": "Windows-10-10.0.19045-SP0",
+  "machine_architecture": "AMD64",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "benchmark_datetime_utc": "2026-12-29T20:46:50Z",
+  "dataset_identifier": "addis_ababa_roads.graphml (AASTU 4 km radius)",
+  "original_graph_nodes": 5255,
+  "processed_graph_nodes": 5255,
+  "processed_directed_edges": 14517,
+  "route_pair_count": 6,
+  "warmup_runs_per_algorithm_per_route": 2,
+  "measured_repetitions_per_algorithm_per_route": 10,
+  "algorithms": [
+    "Dijkstra",
+    "A*"
+  ],
+  "timing_method": "time.perf_counter() around the algorithm call only",
+  "metric_definitions": "visited_nodes: unique nodes encountered; expanded_nodes: nodes whose outgoing edges were scanned; examined_edges: outgoing adjacency entries inspected; identical definitions for both algorithms as documented in algorithms/path_utils.py",
+  "execution_order": "algorithm order alternated between repetitions",
+  "memory_measurement": "tracemalloc Python-traced peak bytes, measured in a separate pass after all timing runs",
+  "aggregation_method": "per-route medians first; overall time is the mean of per-route medians with equal weight per route; node/edge figures are means of per-route deterministic counts",
+  "selection_seed": 20260101
+}

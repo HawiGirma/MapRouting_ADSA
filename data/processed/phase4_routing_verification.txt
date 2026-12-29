@@ -1,0 +1,43 @@
+PHASE 4 — ROUTING ALGORITHM VERIFICATION
+========================================
+
+Dataset:
+Original nodes: 5255
+Processed nodes: 5255
+Processed directed edges: 14517
+
+SOURCE:
+5532653988
+
+DESTINATION:
+7800915179
+
+DIJKSTRA:
+Route found: True
+Route distance: 4705.073264691688 meters
+Execution time: 6.5820999998322804 ms
+Visited nodes: 2955
+Expanded nodes: 2849
+Examined edges: 8198
+Path length: 34
+
+A*:
+Route found: True
+Route distance: 4705.073264691688 meters
+Execution time: 2.683600000636943 ms
+Visited nodes: 323
+Expanded nodes: 262
+Examined edges: 734
+Path length: 34
+
+CORRECTNESS:
+Both algorithms found a route: True
+Route distances equivalent: True
+Dijkstra path valid: True
+A* path valid: True
+
+UNIT TESTS:
+76
+0
+
+PHASE 4: PASS
